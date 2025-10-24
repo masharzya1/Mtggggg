@@ -1,0 +1,17 @@
+    {
+      "rewrites": [
+        {
+          "source": "/(.*)",
+          "destination": "/index.html"
+        }
+      ],
+      "functions": {
+    "api/upload-image.js": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "IMGBB_API_KEY": "74ab1b5e9a3dd246d0c7745d5e33d051"
+  }
+}
+    
